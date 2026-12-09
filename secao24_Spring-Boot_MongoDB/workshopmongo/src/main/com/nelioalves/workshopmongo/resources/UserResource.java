@@ -14,6 +14,7 @@ import java.util.List;
 @RequestMapping(value = "/users")
 public class UserResource {
 
+    /* kkkkk */
     @RequestMapping(method= RequestMethod.GET)
     public ResponseEntity<List<User>> findAll() {
         User maria  = new User("1", "Maria Brown", "maria@gmail.com");
